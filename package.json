@@ -1,0 +1,10 @@
+{
+  "name": "vrack2-test",
+  "version": "0.0.1",
+  "description": "Тестовые устройства VRack2: стимул, приёмник и оракул для бинарных тестов (см. README.md)",
+  "main": "index.js",
+  "author": "Boris Bobylev",
+  "devDependencies": {
+    "@types/node": "^24.9.1"
+  }
+}
